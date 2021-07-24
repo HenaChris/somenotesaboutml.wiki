@@ -1,5 +1,7 @@
 # 一.lstm的一些记录
-
+1. 参考链接
+https://www.jianshu.com/p/4b4701beba92
+https://zhuanlan.zhihu.com/p/32085405
 1.  算法结构
 
      lstm的内部结构，以及神经元内隐藏单元的个数的区别。隐藏状态的形状与隐藏单元格的形状一致。
