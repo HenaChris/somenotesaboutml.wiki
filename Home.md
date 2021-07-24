@@ -1,9 +1,9 @@
 # 一.lstm的一些记录
-1. 参考链接
+## 1. 参考链接
 
 https://www.jianshu.com/p/4b4701beba92  
 https://zhuanlan.zhihu.com/p/32085405
-1.  算法结构
+## 2.  算法结构
 
      lstm的内部结构，以及神经元内隐藏单元的个数的区别。隐藏状态的形状与隐藏单元格的形状一致。
 ![](https://img-blog.csdn.net/20180614192654738?watermark/2/text/aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L2hlcnJfa3Vu/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70)
@@ -18,7 +18,7 @@ https://zhuanlan.zhihu.com/p/32085405
 ![](https://pic2.zhimg.com/v2-556c74f0e025a47fea05dc0f76ea775d_r.jpg)
 
 
-2. 多层lstm
+## 3. 多层lstm
 
     下一层的lstm的输入应该是上一层lstm每个时间步隐藏状态的输出
 ![](https://www.freesion.com/images/942/cbe9c11668f7aa42cc3b0fdf7b18eeee.png)
