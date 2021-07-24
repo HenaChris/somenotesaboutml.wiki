@@ -11,9 +11,8 @@ https://zhuanlan.zhihu.com/p/32085405
      注意，输入与上一期的隐藏状态是concatenate的方式链接的。最后输出的细胞状态与隐藏状态都是内积再相加。
 ![](https://pic4.zhimg.com/80/v2-15c5eb554f843ec492579c6d87e1497b_720w.jpg)
 
-![](https://pic1.zhimg.com/v2-d044fd0087e1df5d2a1089b441db9970_r.jpg)
-
-    遗忘门、输入门和输出门都是sigmoid激活，候选隐藏细胞才是tanh激活，遗忘门和输入门分别点积上一时间步的细胞及候选细胞再相加得到现在时间步的细胞状态，  
+![](https://pic1.zhimg.com/v2-d044fd0087e1df5d2a1089b441db9970_r.jpg)  
+       遗忘门、输入门和输出门都是sigmoid激活，候选隐藏细胞才是tanh激活，遗忘门和输入门分别点积上一时间步的细胞及候选细胞再相加得到现在时间步的细胞状态，  
 输出门与tanh激活后的细胞点积得到现在时间步的隐藏状态，现在时间步的细胞以及隐藏状态分别输出到下一时间步，继续与下一时间步的输入计算。
 
 ![](https://pic2.zhimg.com/v2-556c74f0e025a47fea05dc0f76ea775d_r.jpg)
